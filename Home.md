@@ -1,6 +1,7 @@
 # 国内版バイオハッカソン BH25.7
 
-![bh25.7-logo](https://github.com/dbcls/bh25.7/)
+<!-- この Wiki に画像をドラッグ&ドロップすると自動で下記のようにリンクされる -->
+![bh25 7-logo](https://github.com/user-attachments/assets/79374e7c-a480-4cdb-90b8-db28a2bf6996)
 
 ## 開催概要
 
