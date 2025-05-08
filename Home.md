@@ -12,7 +12,7 @@
 * 日時：2025年7月6日(日)〜7月11日(金)
 * 会場：[三国オーシャンリゾート＆ホテル](https://breezbay-group.com/mikuni-ocean/) 越前の間（〒913-0048 福井県坂井市三国町緑ヶ丘4丁目4-8）
   * [アクセス](https://breezbay-group.com/mikuni-ocean/access/)
-  * 7月6日はワークショップ会場の[福井市地域交流プラザ](https://www.city.fukui.lg.jp/sisei/plan/sonota/sisetu1.html) AOSSA 研修室601A-C からバスで送迎します
+    * 7月6日はワークショップ会場の[福井市地域交流プラザ](https://www.city.fukui.lg.jp/sisei/plan/sonota/sisetu1.html) AOSSA 研修室601A-C からバスで送迎します
 
 ## 開催趣旨
 
