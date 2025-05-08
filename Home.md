@@ -58,6 +58,7 @@
 * 航空券や現地までの交通手段などは各自で手配してください。
 * ソフトウェア開発用機材の貸出はありませんので、各自無線LANが利用可能なノートPCなどをご持参ください。
 
+<!-- https://www.google.com/a/cpanel/biohackathon.org/Dashboard から Directory/Groups に行って作成 -->
 質問事項等ありましたら、オーガナイザー bh25.7@biohackathon.org 宛にご相談下さい。
 
 ## プログラム
