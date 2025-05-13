@@ -5,14 +5,13 @@
 
 ## 開催概要
 
-2025年7月6日から11日にかけて、三国（福井県）にて国内のライフサイエンスデータベースの構築者と利用者向けの技術勉強会として、第16回 国内版バイオハッカソン BH24.6 を開催いたします。
+2025年7月6日から11日にかけて、三国（福井県）にて国内のライフサイエンスデータベースの構築者と利用者向けの技術勉強会として、第16回 国内版バイオハッカソン BH25.7 を開催いたします。
 
 * 主催：[ライフサイエンス統合データベースセンター](https://dbcls.rois.ac.jp/) (DBCLS)
   * 共催：[質量分析インフォマティクス研究会](http://ms-bio.info/) (JSBi公募研究会)
 * 日時：2025年7月6日(日)〜7月11日(金)
-* 会場：[三国オーシャンリゾート＆ホテル](https://breezbay-group.com/mikuni-ocean/) 越前の間（〒913-0048 福井県坂井市三国町緑ヶ丘4丁目4-8）
-  * [アクセス](https://breezbay-group.com/mikuni-ocean/access/)
-    * 7月6日はワークショップ会場の[福井市地域交流プラザ](https://www.city.fukui.lg.jp/sisei/plan/sonota/sisetu1.html) AOSSA 研修室601A-C からバスで送迎します
+* 会場：[三国オーシャンリゾート＆ホテル](https://breezbay-group.com/mikuni-ocean/) 越前の間（〒913-0048 福井県坂井市三国町緑ヶ丘4丁目4-8 [アクセス](https://breezbay-group.com/mikuni-ocean/access/)）
+  * 7月6日はワークショップ会場の[福井市地域交流プラザ](https://www.city.fukui.lg.jp/sisei/plan/sonota/sisetu1.html) AOSSA 研修室601A-C からバスで送迎します
 
 ## 開催趣旨
 
@@ -139,4 +138,6 @@ Togothon の Slack の #bh25-7 チャンネルで参加者間の情報共有を�
 ### オーガナイザー
 
 * DBCLS: 五斗, 片山, 川島, 箕輪, 守屋, 山本, 千葉, 細田, 池田, 申, 大田, 高月, 佐久間
+  * 問い合わせ先: bh25.7@biohackathon.org
+
 
