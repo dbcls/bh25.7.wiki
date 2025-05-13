@@ -29,7 +29,7 @@
 <!-- adminでフォームを昨年度分からコピペ改訂し、responsesからシートを作成、Extensions/Apps Scriptをコピペして改訂 -->
 <!-- Apps Scriptの左アイコンメニューからTriggersを選択、create a new triggerでmailConfirmationがHeadでFrom spreadsheetのOn form submitかつNotify me immediatelyに設定して保存 -->
 
-* BH25.7 参加登録フォーム → https://bit.ly/bh25-7-regist (準備中)
+* BH25.7 参加登録フォーム → https://forms.gle/7obQxYHKyCXDJWM46
   * 参加登録開始： 5/12 (月)
   * 参加登録締切： 6/5 (木)
   * お申込み確認通知のメールが届かない場合は、上記のオーガナイザー宛に連絡下さい。
