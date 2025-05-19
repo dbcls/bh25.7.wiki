@@ -61,7 +61,8 @@
 * ソフトウェア開発用機材の貸出はありませんので、各自無線LANが利用可能なノートPCなどをご持参ください。
 
 <!-- https://www.google.com/a/cpanel/biohackathon.org/Dashboard から Directory/Groups に行って作成 -->
-質問事項等ありましたら、オーガナイザー bh25.7@biohackathon.org 宛にご相談下さい。
+お問い合わせ：
+* 質問事項等ありましたら、オーガナイザー bh25.7@biohackathon.org 宛にご相談下さい。
 * 併催の質量分析インフォマティクス・ハッカソンの内容についてのご質問等は ms.bio.info@gmail.com 宛にご相談ください。
 
 ## プログラム
