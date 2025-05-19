@@ -62,6 +62,7 @@
 
 <!-- https://www.google.com/a/cpanel/biohackathon.org/Dashboard から Directory/Groups に行って作成 -->
 質問事項等ありましたら、オーガナイザー bh25.7@biohackathon.org 宛にご相談下さい。
+また、併催の質量分析インフォマティクス・ハッカソンの内容についてのご質問等は ms.bio.info@gmail.com 宛にご相談ください。
 
 ## プログラム
 
