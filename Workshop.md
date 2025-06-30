@@ -1,7 +1,7 @@
 # BH25.7 Workshop
 
-発表者の方は[こちらのDocs](https://docs.google.com/document/d/1yNAhOBO_eXGxStE2EqFep5fXot66aoOgcWiEkAE8ARA/edit?usp=sharing)を編集してください。
-後日こちらのWikiに反映いたします。
+* 発表者の方は[こちらのDocs](https://docs.google.com/document/d/1yNAhOBO_eXGxStE2EqFep5fXot66aoOgcWiEkAE8ARA/edit?usp=sharing)を編集してください。
+* 後日こちらのWikiに反映いたします。
 
 ## Program and slides
 
