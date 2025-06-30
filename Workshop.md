@@ -9,8 +9,6 @@
 * 発表時間は10〜15分、質疑込みで最大20分です（質量インフォは30分）
 * 短く終わる分には構いません
 * 公開可能であればできるだけスライドをリンクして頂けるようお願いします
-  * タイトル・スライドについては[こちらのDocs](https://docs.google.com/document/d/1yNAhOBO_eXGxStE2EqFep5fXot66aoOgcWiEkAE8ARA/edit?usp=sharing)を編集してください
-  * 後日こちらのWikiに反映いたします。
 
 ### [ライフサイエンス統合データベースセンター](https://dbcls.rois.ac.jp/)
 
