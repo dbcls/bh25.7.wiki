@@ -33,5 +33,6 @@
 * 15:20-15:40 integMET:公共メタボロミクスデータの統合と再解析のための新規プラットフォームの開発：早川
 * 15:40-16:00 jPOSTの概要：守屋 勇樹 (DBCLS)
 * 16:00-16:20 非典型翻訳：高見
-* 16:20-16:40 Shin-massbankの活用：鳥越
-* 16:40-17:00 jPOST・Shin-massbankリポジトリ：吉沢
+* 16:20-16:30 Shin-MassBank：吉沢 明康（新潟大学）
+* 16:30-16:40 Shin-massbankの活用：鳥越
+* 16:40-17:00 Repositories ～for mass spectrometry data～：吉沢 明康（新潟大学）
