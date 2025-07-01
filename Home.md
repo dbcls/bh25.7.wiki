@@ -104,7 +104,7 @@
 
 会期中に検討するテーマです。自由に追記・編集して頂ければと思います。
 
-* 自己紹介ページ → https://bit.ly/bh25-7-intro (準備中)
+* 自己紹介ページ → [https://bit.ly/bh25-7-intro](https://bit.ly/bh25-7-intro) (準備中)
 * 課題出しページ → https://bit.ly/bh25-7-plan (準備中)
 * 成果報告ページ → https://bit.ly/bh25-7-wrapup (準備中)
 
