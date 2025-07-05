@@ -31,7 +31,7 @@
 * 15:00-15:20 コーヒーブレイク
 
 * 15:20-15:40 integMET:公共メタボロミクスデータの統合と再解析のための新規プラットフォームの開発：早川 英介 (九州工業大学)
-* 15:40-16:00 jPOSTの概要：守屋 勇樹 (DBCLS)
+* 15:40-16:00 [jPOSTの概要とDB紹介](https://docs.google.com/presentation/d/1w6pOFv-xOFW5I_8MY7_qMvihESTvxmV9FJC_wJpBpJ4/edit?usp=sharing)：守屋 勇樹 (DBCLS)
 * 16:00-16:20 N-terminomics解析とデータベース構築：高見 知代 (新潟大学)
 * 16:20-16:30 Shin-MassBank：吉沢 明康（新潟大学）
 * 16:30-16:40 Shin-massbankの活用：鳥越 大平 (九州大学)
