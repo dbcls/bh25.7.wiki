@@ -1,5 +1,9 @@
 # BH25.7 Workshop
 
+## Zoom
+
+https://us02web.zoom.us/j/88645921675?pwd=RrvVcZ2VTQ1AN3DbMkIfa4jBXCMa7F.1
+
 ## Program and slides
 
 発表タイトル・時間・順番は変更になる可能性があります。
