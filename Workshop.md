@@ -12,7 +12,7 @@
 
 ### [ライフサイエンス統合データベースセンター](https://dbcls.rois.ac.jp/)
 
-* 13:00-13:20 [国内版バイオハッカソンとDBCLSの基盤技術開発](スライドURL記載予定)：片山 俊明 (DBCLS)
+* 13:00-13:20 [国内版バイオハッカソンとDBCLSの基盤技術開発](https://docs.google.com/presentation/d/17DpFpJRHyxTogU3rTbeZpAAqlb-qgAR8aCPJLfvRHHY/edit?usp=sharing)：片山 俊明 (DBCLS)
 
 ### [質量分析インフォマティクス研究会](http://ms-bio.info/)
 
